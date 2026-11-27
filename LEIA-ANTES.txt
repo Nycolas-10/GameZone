@@ -1,0 +1,16 @@
+GAMEZONE - ENTREGA ESCOLAR
+
+1) Extraia a pasta GameZone para C:\xampp\htdocs\
+2) Importe database/schema.sql no phpMyAdmin
+3) Copie .env.example para .env
+4) Confira a conexão do banco no .env
+5) Acesse http://localhost/GameZone
+
+Admin de demonstração:
+admin@gamezone.com
+password
+
+IMPORTANTE:
+- O pagamento é simulado.
+- A atividade exige entrega via repositório GitHub/GitLab com commits feitos ao longo do desenvolvimento.
+- O ZIP é apenas para facilitar a transferência dos arquivos; não substitui a entrega pelo repositório remoto.
